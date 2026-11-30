@@ -51,7 +51,7 @@
     "@actions/http-client": "^4.0.1",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
     "@types/decompress": "^4.2.7",
     "@types/node": "^25.9.9",
     "@typescript-eslint/eslint-plugin": "^8.72.2",
